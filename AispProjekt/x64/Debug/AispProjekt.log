@@ -1,0 +1,4 @@
+﻿  stockDataBase.cpp
+C:\Users\anton\Desktop\AispProjekt\AispProjekt\stockDataBase.cpp(61,42): warning C4101: 'e': unreferenced local variable
+C:\Users\anton\Desktop\AispProjekt\AispProjekt\stockDataBase.cpp(272,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  AispProjekt.vcxproj -> C:\Users\anton\Desktop\AispProjekt\x64\Debug\AispProjekt.exe
